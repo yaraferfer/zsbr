@@ -321,20 +321,20 @@ nav a {
     cursor: pointer;
     font-size: 16px;
 }
-input, select, textarea {
+input select textarea {
     box-sizing: border-box;
     font-family: Arial, sans-serif;
 }
-.re10, .re11, .re12, .re17, .re18,
-.re25, .re34, .re46 {
+.re10 .re11 .re12 .re17 .re18
+.re25 .re34 .re46 {
     display: flex;
     align-items: center;
     padding-left: 10px;
     box-sizing: border-box;
 }
-main,
-.produto,
-.informacoes,
+main
+.produto
+.informacoes
 .informacoes-produto {
     display: contents;
 }
