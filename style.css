@@ -1,0 +1,343 @@
+body {
+    padding: 0px;
+    margin: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    box-sizing: border-box;
+}
+.container {
+    width: 1024px;
+    height: 1536px;
+    background-color: #fdfdfd;
+    display: flex;
+    flex-wrap: wrap;
+}
+.re2 {
+    width: 1004px;
+    height: 103px;
+    background-color: #0658c6;
+    display: flex;
+    flex-wrap: wrap;
+}
+.c4 {
+    width: 78px;
+    height: 77px;
+    background-color: #fcde56;
+    border-radius: 50%;
+    margin-top: 13px;
+    margin-left: 40px;
+}
+.re5 {
+    background-color: #FCDE56;
+    width: 92px;
+    height: 39px;
+    position: absolute;
+    margin-left: 528px;
+    margin-top: 30px;
+}
+.re6 {
+    background-color:#FCDE56;
+    width: 92px;
+    height: 39px;
+    margin-left: 528px;
+    margin-top:30px;
+}
+.re7 {
+    width: 91px;
+    height: 39px;
+    background-color: #FCDE56;
+    margin-left: 32px;
+    margin-top: 30px;
+}
+.re8 {
+    width: 92px;
+    height: 39px;
+    background-color: #FCDE56;
+    margin-left: 32px;
+    margin-top: 30px;
+}
+.q9 {
+    width: 377px;
+    height: 378px;
+    background-color: #fddd52;
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 822px;
+    margin-left: 25px;
+}
+.re10 {
+    width: 548px;
+    height: 96px;
+    background-color: #fdde53;
+    margin-left: 28px;
+    margin-top: 13px;
+}
+.re11 {
+    width: 518px;
+    height: 51px;
+    background-color: #fdde52;
+    position: absolute;
+    margin-top: 287px;
+    margin-left: 428px;
+}
+.re12 {
+    width: 417px;
+    height: 39px;
+    background-color: #fdde52;
+    position: absolute;
+    margin-top: 372px;
+    margin-left: 428px;
+}
+.re13 {
+    width: 341px;
+    height: 69px;
+    background-color: #0658c6;
+    position: absolute;
+    margin-top: 450px;
+    margin-left: 428px;
+}
+.re15 {
+    width: 465px;
+    height: 253px;
+    background-color: #dc3936;
+    position: absolute;
+    margin-top: 575px;
+    margin-left: 18px;
+}
+.re16 {
+    width: 465px;
+    height: 253px;
+    background-color: #dc3936;
+    position: absolute;
+    margin-top: 575px;
+    margin-left: 518px;
+}
+.re17 {
+    background-color: #27a451;
+    margin-top: 22px;
+    width: 413px;
+    height: 51px;
+    margin-left: 28px;
+}
+.re18 {
+    margin-left: 28px;
+    width: 411px;
+    height: 50px;
+    background-color: #26a451;
+    margin-top: 22px;
+}
+.re21 {
+    width: 414px;
+    height: 138px;
+    background-color: #fddd52;
+    margin-left: 28px;
+    margin-top: 20px;
+}
+.re22 {
+    width: 415px;
+    height: 138px;
+    background-color: #fdde52;
+    margin-left: 28px;
+    margin-top: 20px;
+}
+.re23a {
+    width: 973px;
+    height: 553px;
+    background-color: #dc3a36;
+    padding: 15px;
+    position: absolute;
+    margin-left: 15px;
+    margin-top: 868px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.re25 {
+    width: 923px;
+    height: 50px;
+    background-color: #26a451;
+    margin-top: 7px;
+    margin-left: 10px;
+}
+.gc {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px 20px;
+}
+.lc {
+    display: flex;
+    align-items: center;
+    gap:10px;
+}
+.lc2 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.lc3 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.lc4 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.re28 {
+    width: 165px;
+    height: 31px;
+    background-color: #26a452;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+.re32 {
+    width: 165px;
+    height: 31px;
+    background-color: #26a452;
+    margin-top: 18px;
+    margin-left: 10px;
+}
+.re26 {
+    width: 258px;
+    height: 38px;
+    background-color: #fddd51;
+    margin-top: 12px;
+    margin-left: 5px;
+}
+.re29 {
+    width: 165px;
+    height: 31px;
+    background-color: #26a452;
+    margin-top: 10px;
+    margin-left: 10px;
+}
+.re27 {
+    width: 258px;
+    height: 38px;
+    background-color: #fddd51;
+    margin-top: 12px;
+    margin-left: 5px;
+}
+
+.re30 {
+    width: 258px;
+    height: 40px;
+    background-color: #fdde51;
+    margin-left: 5px;
+    margin-top: 17px;
+}
+.re33 {
+    width: 168px;
+    height: 32px;
+    background-color: #27a452;
+    margin-left: 10px;
+    margin-top: 18px;
+}
+.re31 {
+    width: 257px;
+    height: 40px;
+    background-color: #fdde52;
+    margin-left: 5px;
+    margin-top: 17px;
+}
+.re34 {
+    background-color: #26a351;
+    width: 924px;
+    height: 29px;
+    margin-top: 25px;
+    margin-left: 10px;
+}
+.re37 {
+    width: 926px;
+    height: 119px;
+    background-color: #fddd52;
+    margin-left: 10px;
+    margin-top: 5px;
+}
+.re38 {
+    width: 30px;
+    height: 29px;
+    background-color: #Fddd53;
+    margin-left: 10px;
+    margin-top: 12px;
+}
+.re40 {
+    width: 454px;
+    height: 22px;
+    background-color: #27a350;
+    margin-top: 8px;
+}
+.re43 {
+    width: 287px;
+    height: 51px;
+    background-color: #0658c6;
+    margin-left: 10px;
+    margin-top: 8px;
+}
+.re44 {
+    width: 1004px;
+    height: 90px;
+    background-color: #0657c5;
+    display: flex;
+    align-self: flex-end;
+    align-items: center;
+}
+.re46 {
+    width: 193px;
+    height: 34px;
+    background-color: #fcdd55;
+    display: flex;
+    align-self: center;
+    margin-left: 405px;
+    margin-bottom: 20px;
+}
+
+/* Links do menu */
+nav {
+    display: flex;
+}
+
+nav a {
+    color: black;
+    text-decoration: none;
+    text-align: center;
+    font-weight: bold;
+    padding-top: 9px;
+}
+.re13 {
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    font-weight: bold;
+    padding: 15px;
+    box-sizing: border-box;
+}
+.re43 {
+    color: white;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+input, select, textarea {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+.re10, .re11, .re12, .re17, .re18,
+.re25, .re34, .re46 {
+    display: flex;
+    align-items: center;
+    padding-left: 10px;
+    box-sizing: border-box;
+}
+main,
+.produto,
+.informacoes,
+.informacoes-produto {
+    display: contents;
+}
+
+.re23a form {
+    display: contents;
+}
